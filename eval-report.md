@@ -1,13 +1,13 @@
 # Suite reliability eval report
 
-_Generated: 2026-11-30T18:34:09.194Z_  
+_Generated: 2026-12-02T01:20:14.822Z_  
 _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agent `stop` hook._
 
 ## Flake rate
 
 | Metric | Value |
 |--------|-------|
-| **Rate** | **3.5%** (37 flaky / 1063 executed outcomes) |
+| **Rate** | **3.5%** (37 flaky / 1064 executed outcomes) |
 | **Window** | Last **18** Playwright CI runs (10 per workflow max, e2e + test-generation) |
 
 **How measured:** Parsed Playwright list-reporter lines (`N flaky`, `M passed`) from `gh run view --log` on the last N E2E and test-generation workflow runs.
@@ -19,6 +19,7 @@ _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agen
 
 | Run | Workflow | Conclusion | Flaky | Passed |
 |-----|----------|------------|-------|--------|
+| [46484181535](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/46484181535) | test-generation.yml | failure | 1 | 60 |
 | [46031476607](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/46031476607) | test-generation.yml | failure | 1 | 59 |
 | [45858795678](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/45858795678) | test-generation.yml | failure | 1 | 59 |
 | [45658123967](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/45658123967) | test-generation.yml | failure | 1 | 60 |
@@ -27,7 +28,6 @@ _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agen
 | [44758120211](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/44758120211) | test-generation.yml | success | 0 | 59 |
 | [44553230911](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/44553230911) | test-generation.yml | success | 2 | 60 |
 | [44332147831](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/44332147831) | test-generation.yml | success | 1 | 59 |
-| [44115285039](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/44115285039) | test-generation.yml | success | 1 | 59 |
 | [43147019380](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43147019380) | e2e.yml | failure | 3 | 57 |
 | [43146842159](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43146842159) | e2e.yml | failure | 1 | 58 |
 | [43146812123](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43146812123) | e2e.yml | failure | 1 | 58 |
