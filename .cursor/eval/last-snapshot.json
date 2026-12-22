@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:22:57.024Z",
+  "generatedAt": "2026-12-22T13:35:17.550Z",
   "flake": {
     "windowRuns": 18,
     "configuredN": 10,
@@ -8,6 +8,14 @@
       "test-generation.yml"
     ],
     "perRun": [
+      {
+        "runId": 50820310904,
+        "workflow": "test-generation.yml",
+        "conclusion": "success",
+        "createdAt": "2026-12-21T14:17:42Z",
+        "flaky": 0,
+        "passed": 60
+      },
       {
         "runId": 50290723577,
         "workflow": "test-generation.yml",
@@ -71,14 +79,6 @@
         "createdAt": "2026-12-09T19:59:16Z",
         "flaky": 0,
         "passed": 60
-      },
-      {
-        "runId": 48121418234,
-        "workflow": "test-generation.yml",
-        "conclusion": "failure",
-        "createdAt": "2026-12-08T17:42:04Z",
-        "flaky": 1,
-        "passed": 59
       },
       {
         "runId": 43147019380,
@@ -154,10 +154,10 @@
       }
     ],
     "totals": {
-      "flaky": 25,
-      "passed": 1055
+      "flaky": 24,
+      "passed": 1056
     },
-    "ratePct": "2.3",
+    "ratePct": "2.2",
     "measurement": "Parsed Playwright list-reporter lines (`N flaky`, `M passed`) from `gh run view --log` on the last N E2E and test-generation workflow runs."
   },
   "heal": {
