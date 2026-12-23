@@ -1,6 +1,6 @@
 # Suite reliability eval report
 
-_Generated: 2026-12-22T13:35:17.550Z_  
+_Generated: 2026-12-23T13:13:14.265Z_  
 _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agent `stop` hook._
 
 ## Flake rate
@@ -19,6 +19,7 @@ _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agen
 
 | Run | Workflow | Conclusion | Flaky | Passed |
 |-----|----------|------------|-------|--------|
+| [51069981957](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/51069981957) | test-generation.yml | success | 0 | 60 |
 | [50820310904](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/50820310904) | test-generation.yml | success | 0 | 60 |
 | [50290723577](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/50290723577) | test-generation.yml | failure | 0 | 60 |
 | [50052294627](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/50052294627) | test-generation.yml | success | 0 | 60 |
@@ -27,7 +28,6 @@ _Regenerate: `npm run eval:report` (local) or after `test-generation.yml` / agen
 | [49430775884](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/49430775884) | test-generation.yml | success | 0 | 60 |
 | [48893285807](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/48893285807) | test-generation.yml | failure | 0 | 60 |
 | [48657326366](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/48657326366) | test-generation.yml | failure | 0 | 60 |
-| [48392324163](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/48392324163) | test-generation.yml | failure | 0 | 60 |
 | [43147019380](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43147019380) | e2e.yml | failure | 3 | 57 |
 | [43146842159](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43146842159) | e2e.yml | failure | 1 | 58 |
 | [43146812123](https://github.com/mark-verk/ai-assisted-qa-automation/actions/runs/43146812123) | e2e.yml | failure | 1 | 58 |
