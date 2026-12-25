@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:20:42.672Z",
+  "generatedAt": "2026-12-25T13:09:27.350Z",
   "flake": {
     "windowRuns": 18,
     "configuredN": 10,
@@ -8,6 +8,14 @@
       "test-generation.yml"
     ],
     "perRun": [
+      {
+        "runId": 51592926157,
+        "workflow": "test-generation.yml",
+        "conclusion": "success",
+        "createdAt": "2026-12-24T13:16:55Z",
+        "flaky": 0,
+        "passed": 60
+      },
       {
         "runId": 51339971847,
         "workflow": "test-generation.yml",
@@ -69,14 +77,6 @@
         "workflow": "test-generation.yml",
         "conclusion": "success",
         "createdAt": "2026-12-15T00:37:35Z",
-        "flaky": 0,
-        "passed": 60
-      },
-      {
-        "runId": 48893285807,
-        "workflow": "test-generation.yml",
-        "conclusion": "failure",
-        "createdAt": "2026-12-11T22:54:51Z",
         "flaky": 0,
         "passed": 60
       },
